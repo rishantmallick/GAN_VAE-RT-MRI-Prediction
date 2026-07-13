@@ -1,4 +1,3 @@
-# GAN_VAE_Transformers-RT-MRI-Prediction
 # 🧠 GAN, VAE & Transformers for RT-MRI Contour Prediction — Theoretical Foundation
 
 ---
